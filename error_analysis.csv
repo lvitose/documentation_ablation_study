@@ -1,0 +1,294 @@
+model,config,error_category,count,pct
+GPT-4o-mini,D0_full,none,57,27.1
+GPT-4o-mini,D0_full,success,99,47.1
+GPT-4o-mini,D0_full,syntax_error,54,25.7
+GPT-4o-mini,D1_keysOnly,none,55,26.2
+GPT-4o-mini,D1_keysOnly,success,101,48.1
+GPT-4o-mini,D1_keysOnly,syntax_error,54,25.7
+GPT-4o-mini,D1_typesOnly,none,60,28.6
+GPT-4o-mini,D1_typesOnly,success,84,40.0
+GPT-4o-mini,D1_typesOnly,syntax_error,66,31.4
+GPT-4o-mini,D1_distinctOnly,none,50,23.8
+GPT-4o-mini,D1_distinctOnly,success,91,43.3
+GPT-4o-mini,D1_distinctOnly,syntax_error,69,32.9
+GPT-4o-mini,D1_full,none,53,25.2
+GPT-4o-mini,D1_full,success,97,46.2
+GPT-4o-mini,D1_full,syntax_error,60,28.6
+GPT-4o-mini,D2_descOnly,none,74,35.2
+GPT-4o-mini,D2_descOnly,success,71,33.8
+GPT-4o-mini,D2_descOnly,syntax_error,65,31.0
+GPT-4o-mini,D2_relOnly,none,70,33.3
+GPT-4o-mini,D2_relOnly,success,107,51.0
+GPT-4o-mini,D2_relOnly,syntax_error,33,15.7
+GPT-4o-mini,D2_full,none,75,35.7
+GPT-4o-mini,D2_full,success,89,42.4
+GPT-4o-mini,D2_full,syntax_error,46,21.9
+GPT-4o-mini,D3_def,none,76,36.2
+GPT-4o-mini,D3_def,success,89,42.4
+GPT-4o-mini,D3_def,syntax_error,45,21.4
+GPT-4o-mini,D3_ops,none,106,50.5
+GPT-4o-mini,D3_ops,success,76,36.2
+GPT-4o-mini,D3_ops,syntax_error,28,13.3
+GPT-4o-mini,D3_full,none,117,55.7
+GPT-4o-mini,D3_full,success,63,30.0
+GPT-4o-mini,D3_full,syntax_error,30,14.3
+GPT-4.1-mini,D0_full,none,81,38.6
+GPT-4.1-mini,D0_full,success,96,45.7
+GPT-4.1-mini,D0_full,syntax_error,33,15.7
+GPT-4.1-mini,D1_keysOnly,none,91,43.3
+GPT-4.1-mini,D1_keysOnly,success,90,42.9
+GPT-4.1-mini,D1_keysOnly,syntax_error,29,13.8
+GPT-4.1-mini,D1_typesOnly,none,85,40.5
+GPT-4.1-mini,D1_typesOnly,success,102,48.6
+GPT-4.1-mini,D1_typesOnly,syntax_error,23,11.0
+GPT-4.1-mini,D1_distinctOnly,none,107,51.0
+GPT-4.1-mini,D1_distinctOnly,success,81,38.6
+GPT-4.1-mini,D1_distinctOnly,syntax_error,22,10.5
+GPT-4.1-mini,D1_full,none,99,47.1
+GPT-4.1-mini,D1_full,success,90,42.9
+GPT-4.1-mini,D1_full,syntax_error,21,10.0
+GPT-4.1-mini,D2_descOnly,none,105,50.0
+GPT-4.1-mini,D2_descOnly,success,79,37.6
+GPT-4.1-mini,D2_descOnly,syntax_error,26,12.4
+GPT-4.1-mini,D2_relOnly,none,119,56.7
+GPT-4.1-mini,D2_relOnly,success,69,32.9
+GPT-4.1-mini,D2_relOnly,syntax_error,22,10.5
+GPT-4.1-mini,D2_full,none,111,52.9
+GPT-4.1-mini,D2_full,success,78,37.1
+GPT-4.1-mini,D2_full,syntax_error,21,10.0
+GPT-4.1-mini,D3_def,none,120,57.1
+GPT-4.1-mini,D3_def,success,72,34.3
+GPT-4.1-mini,D3_def,syntax_error,18,8.6
+GPT-4.1-mini,D3_ops,none,148,70.5
+GPT-4.1-mini,D3_ops,success,46,21.9
+GPT-4.1-mini,D3_ops,syntax_error,16,7.6
+GPT-4.1-mini,D3_full,none,146,69.5
+GPT-4.1-mini,D3_full,success,52,24.8
+GPT-4.1-mini,D3_full,syntax_error,12,5.7
+Gemini 2.0 Flash,D0_full,missing_filter,6,2.9
+Gemini 2.0 Flash,D0_full,misunderstood_question,6,2.9
+Gemini 2.0 Flash,D0_full,none,87,41.4
+Gemini 2.0 Flash,D0_full,partial_answer,9,4.3
+Gemini 2.0 Flash,D0_full,success,23,11.0
+Gemini 2.0 Flash,D0_full,syntax_error,21,10.0
+Gemini 2.0 Flash,D0_full,wrong_aggregation,10,4.8
+Gemini 2.0 Flash,D0_full,wrong_column,18,8.6
+Gemini 2.0 Flash,D0_full,wrong_filter,11,5.2
+Gemini 2.0 Flash,D0_full,wrong_table,19,9.0
+Gemini 2.0 Flash,D1_keysOnly,missing_filter,5,2.4
+Gemini 2.0 Flash,D1_keysOnly,misunderstood_question,3,1.4
+Gemini 2.0 Flash,D1_keysOnly,none,89,42.4
+Gemini 2.0 Flash,D1_keysOnly,partial_answer,7,3.3
+Gemini 2.0 Flash,D1_keysOnly,success,15,7.1
+Gemini 2.0 Flash,D1_keysOnly,syntax_error,22,10.5
+Gemini 2.0 Flash,D1_keysOnly,wrong_aggregation,9,4.3
+Gemini 2.0 Flash,D1_keysOnly,wrong_column,25,11.9
+Gemini 2.0 Flash,D1_keysOnly,wrong_filter,11,5.2
+Gemini 2.0 Flash,D1_keysOnly,wrong_join,1,0.5
+Gemini 2.0 Flash,D1_keysOnly,wrong_table,23,11.0
+Gemini 2.0 Flash,D1_typesOnly,missing_filter,1,0.5
+Gemini 2.0 Flash,D1_typesOnly,misunderstood_question,9,4.3
+Gemini 2.0 Flash,D1_typesOnly,none,97,46.2
+Gemini 2.0 Flash,D1_typesOnly,partial_answer,10,4.8
+Gemini 2.0 Flash,D1_typesOnly,success,26,12.4
+Gemini 2.0 Flash,D1_typesOnly,syntax_error,20,9.5
+Gemini 2.0 Flash,D1_typesOnly,wrong_aggregation,7,3.3
+Gemini 2.0 Flash,D1_typesOnly,wrong_column,21,10.0
+Gemini 2.0 Flash,D1_typesOnly,wrong_filter,3,1.4
+Gemini 2.0 Flash,D1_typesOnly,wrong_join,3,1.4
+Gemini 2.0 Flash,D1_typesOnly,wrong_table,13,6.2
+Gemini 2.0 Flash,D1_distinctOnly,misunderstood_question,6,2.9
+Gemini 2.0 Flash,D1_distinctOnly,none,108,51.4
+Gemini 2.0 Flash,D1_distinctOnly,partial_answer,9,4.3
+Gemini 2.0 Flash,D1_distinctOnly,success,24,11.4
+Gemini 2.0 Flash,D1_distinctOnly,syntax_error,27,12.9
+Gemini 2.0 Flash,D1_distinctOnly,wrong_aggregation,5,2.4
+Gemini 2.0 Flash,D1_distinctOnly,wrong_column,9,4.3
+Gemini 2.0 Flash,D1_distinctOnly,wrong_filter,1,0.5
+Gemini 2.0 Flash,D1_distinctOnly,wrong_join,13,6.2
+Gemini 2.0 Flash,D1_distinctOnly,wrong_table,8,3.8
+Gemini 2.0 Flash,D1_full,missing_filter,2,1.0
+Gemini 2.0 Flash,D1_full,misunderstood_question,14,6.7
+Gemini 2.0 Flash,D1_full,none,108,51.4
+Gemini 2.0 Flash,D1_full,partial_answer,9,4.3
+Gemini 2.0 Flash,D1_full,success,8,3.8
+Gemini 2.0 Flash,D1_full,syntax_error,31,14.8
+Gemini 2.0 Flash,D1_full,wrong_aggregation,3,1.4
+Gemini 2.0 Flash,D1_full,wrong_column,18,8.6
+Gemini 2.0 Flash,D1_full,wrong_filter,7,3.3
+Gemini 2.0 Flash,D1_full,wrong_table,10,4.8
+Gemini 2.0 Flash,D2_descOnly,misunderstood_question,6,2.9
+Gemini 2.0 Flash,D2_descOnly,none,103,49.0
+Gemini 2.0 Flash,D2_descOnly,partial_answer,11,5.2
+Gemini 2.0 Flash,D2_descOnly,success,13,6.2
+Gemini 2.0 Flash,D2_descOnly,syntax_error,27,12.9
+Gemini 2.0 Flash,D2_descOnly,wrong_aggregation,10,4.8
+Gemini 2.0 Flash,D2_descOnly,wrong_column,19,9.0
+Gemini 2.0 Flash,D2_descOnly,wrong_filter,6,2.9
+Gemini 2.0 Flash,D2_descOnly,wrong_table,15,7.1
+Gemini 2.0 Flash,D2_relOnly,missing_filter,2,1.0
+Gemini 2.0 Flash,D2_relOnly,misunderstood_question,6,2.9
+Gemini 2.0 Flash,D2_relOnly,none,110,52.4
+Gemini 2.0 Flash,D2_relOnly,partial_answer,8,3.8
+Gemini 2.0 Flash,D2_relOnly,success,20,9.5
+Gemini 2.0 Flash,D2_relOnly,syntax_error,23,11.0
+Gemini 2.0 Flash,D2_relOnly,wrong_aggregation,8,3.8
+Gemini 2.0 Flash,D2_relOnly,wrong_column,19,9.0
+Gemini 2.0 Flash,D2_relOnly,wrong_filter,7,3.3
+Gemini 2.0 Flash,D2_relOnly,wrong_table,7,3.3
+Gemini 2.0 Flash,D2_full,missing_filter,1,0.5
+Gemini 2.0 Flash,D2_full,misunderstood_question,6,2.9
+Gemini 2.0 Flash,D2_full,none,108,51.4
+Gemini 2.0 Flash,D2_full,partial_answer,12,5.7
+Gemini 2.0 Flash,D2_full,success,10,4.8
+Gemini 2.0 Flash,D2_full,syntax_error,28,13.3
+Gemini 2.0 Flash,D2_full,wrong_aggregation,7,3.3
+Gemini 2.0 Flash,D2_full,wrong_column,17,8.1
+Gemini 2.0 Flash,D2_full,wrong_filter,9,4.3
+Gemini 2.0 Flash,D2_full,wrong_table,12,5.7
+Gemini 2.0 Flash,D3_def,misunderstood_question,4,1.9
+Gemini 2.0 Flash,D3_def,none,110,52.4
+Gemini 2.0 Flash,D3_def,partial_answer,11,5.2
+Gemini 2.0 Flash,D3_def,success,8,3.8
+Gemini 2.0 Flash,D3_def,syntax_error,26,12.4
+Gemini 2.0 Flash,D3_def,wrong_aggregation,10,4.8
+Gemini 2.0 Flash,D3_def,wrong_column,17,8.1
+Gemini 2.0 Flash,D3_def,wrong_filter,8,3.8
+Gemini 2.0 Flash,D3_def,wrong_join,1,0.5
+Gemini 2.0 Flash,D3_def,wrong_table,15,7.1
+Gemini 2.0 Flash,D3_ops,missing_filter,3,1.4
+Gemini 2.0 Flash,D3_ops,misunderstood_question,6,2.9
+Gemini 2.0 Flash,D3_ops,none,133,63.3
+Gemini 2.0 Flash,D3_ops,partial_answer,4,1.9
+Gemini 2.0 Flash,D3_ops,success,14,6.7
+Gemini 2.0 Flash,D3_ops,syntax_error,24,11.4
+Gemini 2.0 Flash,D3_ops,wrong_aggregation,2,1.0
+Gemini 2.0 Flash,D3_ops,wrong_column,2,1.0
+Gemini 2.0 Flash,D3_ops,wrong_filter,10,4.8
+Gemini 2.0 Flash,D3_ops,wrong_table,12,5.7
+Gemini 2.0 Flash,D3_full,misunderstood_question,7,3.3
+Gemini 2.0 Flash,D3_full,none,132,62.9
+Gemini 2.0 Flash,D3_full,partial_answer,5,2.4
+Gemini 2.0 Flash,D3_full,success,5,2.4
+Gemini 2.0 Flash,D3_full,syntax_error,31,14.8
+Gemini 2.0 Flash,D3_full,wrong_aggregation,7,3.3
+Gemini 2.0 Flash,D3_full,wrong_column,4,1.9
+Gemini 2.0 Flash,D3_full,wrong_filter,15,7.1
+Gemini 2.0 Flash,D3_full,wrong_join,1,0.5
+Gemini 2.0 Flash,D3_full,wrong_table,3,1.4
+Gemini 2.5 Flash,D0_full,none,117,55.7
+Gemini 2.5 Flash,D0_full,partial_answer,3,1.4
+Gemini 2.5 Flash,D0_full,success,14,6.7
+Gemini 2.5 Flash,D0_full,syntax_error,21,10.0
+Gemini 2.5 Flash,D0_full,wrong_aggregation,9,4.3
+Gemini 2.5 Flash,D0_full,wrong_column,24,11.4
+Gemini 2.5 Flash,D0_full,wrong_filter,8,3.8
+Gemini 2.5 Flash,D0_full,wrong_join,2,1.0
+Gemini 2.5 Flash,D0_full,wrong_table,12,5.7
+Gemini 2.5 Flash,D1_keysOnly,missing_filter,1,0.5
+Gemini 2.5 Flash,D1_keysOnly,misunderstood_question,2,1.0
+Gemini 2.5 Flash,D1_keysOnly,none,127,60.5
+Gemini 2.5 Flash,D1_keysOnly,partial_answer,5,2.4
+Gemini 2.5 Flash,D1_keysOnly,success,14,6.7
+Gemini 2.5 Flash,D1_keysOnly,syntax_error,16,7.6
+Gemini 2.5 Flash,D1_keysOnly,wrong_aggregation,5,2.4
+Gemini 2.5 Flash,D1_keysOnly,wrong_column,27,12.9
+Gemini 2.5 Flash,D1_keysOnly,wrong_filter,5,2.4
+Gemini 2.5 Flash,D1_keysOnly,wrong_join,2,1.0
+Gemini 2.5 Flash,D1_keysOnly,wrong_table,6,2.9
+Gemini 2.5 Flash,D1_typesOnly,missing_filter,3,1.4
+Gemini 2.5 Flash,D1_typesOnly,misunderstood_question,1,0.5
+Gemini 2.5 Flash,D1_typesOnly,none,126,60.0
+Gemini 2.5 Flash,D1_typesOnly,partial_answer,2,1.0
+Gemini 2.5 Flash,D1_typesOnly,success,19,9.0
+Gemini 2.5 Flash,D1_typesOnly,syntax_error,2,1.0
+Gemini 2.5 Flash,D1_typesOnly,wrong_aggregation,6,2.9
+Gemini 2.5 Flash,D1_typesOnly,wrong_column,29,13.8
+Gemini 2.5 Flash,D1_typesOnly,wrong_filter,10,4.8
+Gemini 2.5 Flash,D1_typesOnly,wrong_join,4,1.9
+Gemini 2.5 Flash,D1_typesOnly,wrong_table,8,3.8
+Gemini 2.5 Flash,D1_distinctOnly,missing_filter,1,0.5
+Gemini 2.5 Flash,D1_distinctOnly,misunderstood_question,2,1.0
+Gemini 2.5 Flash,D1_distinctOnly,none,143,68.1
+Gemini 2.5 Flash,D1_distinctOnly,partial_answer,1,0.5
+Gemini 2.5 Flash,D1_distinctOnly,success,11,5.2
+Gemini 2.5 Flash,D1_distinctOnly,syntax_error,11,5.2
+Gemini 2.5 Flash,D1_distinctOnly,wrong_aggregation,2,1.0
+Gemini 2.5 Flash,D1_distinctOnly,wrong_column,26,12.4
+Gemini 2.5 Flash,D1_distinctOnly,wrong_filter,3,1.4
+Gemini 2.5 Flash,D1_distinctOnly,wrong_join,5,2.4
+Gemini 2.5 Flash,D1_distinctOnly,wrong_table,5,2.4
+Gemini 2.5 Flash,D1_full,misunderstood_question,2,1.0
+Gemini 2.5 Flash,D1_full,none,134,63.8
+Gemini 2.5 Flash,D1_full,partial_answer,7,3.3
+Gemini 2.5 Flash,D1_full,success,6,2.9
+Gemini 2.5 Flash,D1_full,syntax_error,12,5.7
+Gemini 2.5 Flash,D1_full,wrong_aggregation,1,0.5
+Gemini 2.5 Flash,D1_full,wrong_column,27,12.9
+Gemini 2.5 Flash,D1_full,wrong_filter,6,2.9
+Gemini 2.5 Flash,D1_full,wrong_join,3,1.4
+Gemini 2.5 Flash,D1_full,wrong_table,12,5.7
+Gemini 2.5 Flash,D2_descOnly,missing_filter,1,0.5
+Gemini 2.5 Flash,D2_descOnly,misunderstood_question,3,1.4
+Gemini 2.5 Flash,D2_descOnly,none,147,70.0
+Gemini 2.5 Flash,D2_descOnly,partial_answer,5,2.4
+Gemini 2.5 Flash,D2_descOnly,success,4,1.9
+Gemini 2.5 Flash,D2_descOnly,syntax_error,13,6.2
+Gemini 2.5 Flash,D2_descOnly,wrong_aggregation,4,1.9
+Gemini 2.5 Flash,D2_descOnly,wrong_column,20,9.5
+Gemini 2.5 Flash,D2_descOnly,wrong_filter,4,1.9
+Gemini 2.5 Flash,D2_descOnly,wrong_join,4,1.9
+Gemini 2.5 Flash,D2_descOnly,wrong_table,5,2.4
+Gemini 2.5 Flash,D2_relOnly,missing_filter,2,1.0
+Gemini 2.5 Flash,D2_relOnly,misunderstood_question,3,1.4
+Gemini 2.5 Flash,D2_relOnly,none,139,66.2
+Gemini 2.5 Flash,D2_relOnly,partial_answer,4,1.9
+Gemini 2.5 Flash,D2_relOnly,success,5,2.4
+Gemini 2.5 Flash,D2_relOnly,syntax_error,7,3.3
+Gemini 2.5 Flash,D2_relOnly,wrong_aggregation,3,1.4
+Gemini 2.5 Flash,D2_relOnly,wrong_column,24,11.4
+Gemini 2.5 Flash,D2_relOnly,wrong_filter,10,4.8
+Gemini 2.5 Flash,D2_relOnly,wrong_join,1,0.5
+Gemini 2.5 Flash,D2_relOnly,wrong_table,12,5.7
+Gemini 2.5 Flash,D2_full,missing_filter,2,1.0
+Gemini 2.5 Flash,D2_full,misunderstood_question,2,1.0
+Gemini 2.5 Flash,D2_full,none,151,71.9
+Gemini 2.5 Flash,D2_full,partial_answer,1,0.5
+Gemini 2.5 Flash,D2_full,success,2,1.0
+Gemini 2.5 Flash,D2_full,syntax_error,14,6.7
+Gemini 2.5 Flash,D2_full,wrong_aggregation,7,3.3
+Gemini 2.5 Flash,D2_full,wrong_column,25,11.9
+Gemini 2.5 Flash,D2_full,wrong_filter,2,1.0
+Gemini 2.5 Flash,D2_full,wrong_join,1,0.5
+Gemini 2.5 Flash,D2_full,wrong_table,3,1.4
+Gemini 2.5 Flash,D3_def,missing_filter,4,1.9
+Gemini 2.5 Flash,D3_def,misunderstood_question,5,2.4
+Gemini 2.5 Flash,D3_def,none,155,73.8
+Gemini 2.5 Flash,D3_def,partial_answer,3,1.4
+Gemini 2.5 Flash,D3_def,success,5,2.4
+Gemini 2.5 Flash,D3_def,syntax_error,7,3.3
+Gemini 2.5 Flash,D3_def,wrong_aggregation,4,1.9
+Gemini 2.5 Flash,D3_def,wrong_column,15,7.1
+Gemini 2.5 Flash,D3_def,wrong_filter,4,1.9
+Gemini 2.5 Flash,D3_def,wrong_join,3,1.4
+Gemini 2.5 Flash,D3_def,wrong_table,5,2.4
+Gemini 2.5 Flash,D3_ops,missing_filter,4,1.9
+Gemini 2.5 Flash,D3_ops,misunderstood_question,1,0.5
+Gemini 2.5 Flash,D3_ops,none,181,86.2
+Gemini 2.5 Flash,D3_ops,partial_answer,4,1.9
+Gemini 2.5 Flash,D3_ops,success,3,1.4
+Gemini 2.5 Flash,D3_ops,syntax_error,7,3.3
+Gemini 2.5 Flash,D3_ops,wrong_aggregation,3,1.4
+Gemini 2.5 Flash,D3_ops,wrong_column,1,0.5
+Gemini 2.5 Flash,D3_ops,wrong_filter,4,1.9
+Gemini 2.5 Flash,D3_ops,wrong_table,2,1.0
+Gemini 2.5 Flash,D3_full,missing_filter,1,0.5
+Gemini 2.5 Flash,D3_full,misunderstood_question,2,1.0
+Gemini 2.5 Flash,D3_full,none,174,82.9
+Gemini 2.5 Flash,D3_full,partial_answer,2,1.0
+Gemini 2.5 Flash,D3_full,success,3,1.4
+Gemini 2.5 Flash,D3_full,syntax_error,8,3.8
+Gemini 2.5 Flash,D3_full,wrong_aggregation,6,2.9
+Gemini 2.5 Flash,D3_full,wrong_column,6,2.9
+Gemini 2.5 Flash,D3_full,wrong_filter,6,2.9
+Gemini 2.5 Flash,D3_full,wrong_table,2,1.0

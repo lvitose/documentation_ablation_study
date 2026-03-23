@@ -1,0 +1,61 @@
+threshold,model,level,cumulative_solved,pct
+score > 0,GPT-4o-mini,D0,30,42.9
+score > 0,GPT-4o-mini,D1,46,65.7
+score > 0,GPT-4o-mini,D2,54,77.1
+score > 0,GPT-4o-mini,D3,61,87.1
+score > 0,GPT-4o-mini,Never solved,9,12.9
+score > 0,GPT-4.1-mini,D0,36,51.4
+score > 0,GPT-4.1-mini,D1,57,81.4
+score > 0,GPT-4.1-mini,D2,60,85.7
+score > 0,GPT-4.1-mini,D3,69,98.6
+score > 0,GPT-4.1-mini,Never solved,1,1.4
+score > 0,Gemini 2.0 Flash,D0,38,54.3
+score > 0,Gemini 2.0 Flash,D1,54,77.1
+score > 0,Gemini 2.0 Flash,D2,58,82.9
+score > 0,Gemini 2.0 Flash,D3,64,91.4
+score > 0,Gemini 2.0 Flash,Never solved,6,8.6
+score > 0,Gemini 2.5 Flash,D0,44,62.9
+score > 0,Gemini 2.5 Flash,D1,63,90.0
+score > 0,Gemini 2.5 Flash,D2,67,95.7
+score > 0,Gemini 2.5 Flash,D3,70,100.0
+score > 0,Gemini 2.5 Flash,Never solved,0,0.0
+score >= 0.5,GPT-4o-mini,D0,27,38.6
+score >= 0.5,GPT-4o-mini,D1,43,61.4
+score >= 0.5,GPT-4o-mini,D2,51,72.9
+score >= 0.5,GPT-4o-mini,D3,60,85.7
+score >= 0.5,GPT-4o-mini,Never solved,10,14.3
+score >= 0.5,GPT-4.1-mini,D0,34,48.6
+score >= 0.5,GPT-4.1-mini,D1,55,78.6
+score >= 0.5,GPT-4.1-mini,D2,58,82.9
+score >= 0.5,GPT-4.1-mini,D3,67,95.7
+score >= 0.5,GPT-4.1-mini,Never solved,3,4.3
+score >= 0.5,Gemini 2.0 Flash,D0,34,48.6
+score >= 0.5,Gemini 2.0 Flash,D1,51,72.9
+score >= 0.5,Gemini 2.0 Flash,D2,56,80.0
+score >= 0.5,Gemini 2.0 Flash,D3,63,90.0
+score >= 0.5,Gemini 2.0 Flash,Never solved,7,10.0
+score >= 0.5,Gemini 2.5 Flash,D0,42,60.0
+score >= 0.5,Gemini 2.5 Flash,D1,60,85.7
+score >= 0.5,Gemini 2.5 Flash,D2,63,90.0
+score >= 0.5,Gemini 2.5 Flash,D3,69,98.6
+score >= 0.5,Gemini 2.5 Flash,Never solved,1,1.4
+score >= 1.0,GPT-4o-mini,D0,22,31.4
+score >= 1.0,GPT-4o-mini,D1,36,51.4
+score >= 1.0,GPT-4o-mini,D2,44,62.9
+score >= 1.0,GPT-4o-mini,D3,55,78.6
+score >= 1.0,GPT-4o-mini,Never solved,15,21.4
+score >= 1.0,GPT-4.1-mini,D0,31,44.3
+score >= 1.0,GPT-4.1-mini,D1,49,70.0
+score >= 1.0,GPT-4.1-mini,D2,53,75.7
+score >= 1.0,GPT-4.1-mini,D3,65,92.9
+score >= 1.0,GPT-4.1-mini,Never solved,5,7.1
+score >= 1.0,Gemini 2.0 Flash,D0,31,44.3
+score >= 1.0,Gemini 2.0 Flash,D1,46,65.7
+score >= 1.0,Gemini 2.0 Flash,D2,49,70.0
+score >= 1.0,Gemini 2.0 Flash,D3,58,82.9
+score >= 1.0,Gemini 2.0 Flash,Never solved,12,17.1
+score >= 1.0,Gemini 2.5 Flash,D0,36,51.4
+score >= 1.0,Gemini 2.5 Flash,D1,58,82.9
+score >= 1.0,Gemini 2.5 Flash,D2,61,87.1
+score >= 1.0,Gemini 2.5 Flash,D3,68,97.1
+score >= 1.0,Gemini 2.5 Flash,Never solved,2,2.9
